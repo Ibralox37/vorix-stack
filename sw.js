@@ -8,7 +8,7 @@
    seine eigenen Speicher (Name beginnt mit "vorix-stack-"). Fremde Speicher nie anfassen!
    ===================================================================== */
 
-const SPIEL = 'vorix-stack-spiel-3';      // 3 = 3D-Bloecke und Schutzregeln, 08.10.2026
+const SPIEL = 'vorix-stack-spiel-4';      // 4 = Anmelde-Programm mit festem Fingerabdruck, 30.12.2026
 // (2 = Start-Fenster Konto/Gast)
 const SCHRIFT = 'vorix-stack-schrift-1';  // Schriftarten
 const DATEIEN = ['./', './index.html', './manifest.json', './vorix-logo-hell.png',
